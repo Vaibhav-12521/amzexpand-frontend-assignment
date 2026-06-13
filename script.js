@@ -1,4 +1,3 @@
-/* ── Play button keyboard support ── */
     (function () {
       var playBtn = document.querySelector('.s1-play-btn');
       if (!playBtn) return;
@@ -10,7 +9,6 @@
       });
     })();
 
-    /* ── Header scroll ── */
     (function () {
       var header = document.getElementById('site-header');
       window.addEventListener('scroll', function () {
@@ -22,7 +20,6 @@
       }, { passive: true });
     })();
 
-    /* ── Section 7 accordion ── */
     (function () {
       var triggers = document.querySelectorAll('.s7-trigger');
 
@@ -49,7 +46,6 @@
       triggers[0].click();
     })();
 
-    /* ── Section 2 ticker ── */
     (function () {
       var counter = document.getElementById('s2-counter');
       if (!counter) return;
@@ -89,7 +85,6 @@
       obs.observe(document.querySelector('.s2'));
     })();
 
-    /* ── Section 9 expandable ── */
     (function () {
       var trigger = document.querySelector('.s9-expand-trigger');
       var panel   = document.querySelector('.s9-panel');
@@ -109,7 +104,6 @@
       });
     })();
 
-    /* ── Section 5 testimonial carousel (responsive, paginated) ── */
     (function () {
       var track = document.getElementById('s5-track');
       var dotsWrap = document.getElementById('s5-dots');
@@ -120,7 +114,6 @@
       var page = 0;          // current page index
       var dots = [];
 
-      // cards per view — MUST stay in sync with the CSS breakpoints in styles.css
       function perView() {
         var w = window.innerWidth;
         if (w <= 680) return 1;
@@ -147,7 +140,6 @@
       function go(p) {
         var pages = pageCount();
         page = Math.max(0, Math.min(p, pages - 1));
-        // translate by whole pages; gap is 20px between cards
         var per = perView();
         var firstCard = slides[page * per];
         var x = firstCard ? firstCard.offsetLeft : 0;
