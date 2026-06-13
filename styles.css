@@ -1,6 +1,4 @@
-
     :root {
-      /* Surfaces */
       --background:          #F5F4F0;
       --surface-lowest:      #FFFFFF;
       --surface-low:         #F1F0EC;
@@ -9,13 +7,11 @@
       --surface-highest:     #DDDCD8;
       --surface-variant:     #DDDCD8;
 
-      /* Text */
       --on-surface:          #1A1E27;
       --on-surface-variant:  #4A5168;
       --outline:             #7A7F8E;
       --outline-variant:     #C2C5CC;
 
-      /* Brand */
       --primary:             #E8800A;
       --on-primary:          #FFFFFF;
       --primary-container:   #C26100;
@@ -24,20 +20,16 @@
       --inverse-surface:     #272D3C;
       --inverse-on-surface:  #EAECF0;
 
-      /* Secondary (Brand Navy) */
       --secondary:           #1A1E27;
       --secondary-container: #272D3C;
       --on-secondary-container: #EAECF0;
 
-      /* Semantic */
       --error:               #C0392B;
 
-      /* Navy shadows — base #1A1E27 */
       --shadow-sm: 0 1px 2px rgba(26,30,39,.08), 0 6px 18px rgba(26,30,39,.06);
       --shadow-md: 0 2px 6px rgba(26,30,39,.10), 0 14px 34px rgba(26,30,39,.12);
       --shadow-lg: 0 8px 16px rgba(26,30,39,.10), 0 24px 48px rgba(26,30,39,.18);
 
-      /* Spacing — 4px baseline */
       --section-pad: 72px;
       --vsl-width:   800px;
       --max-width:   1280px;
@@ -46,7 +38,6 @@
       --stack-lg:    48px;
       --gutter:      20px;
 
-      /* Radius */
       --r-base: 6px;
       --r-md:   8px;
       --r-lg:   12px;
@@ -63,7 +54,6 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    /* ── SHARED UTILITIES ────────────────────────────────────── */
     .label-caps {
       font-family: 'DM Sans', sans-serif;
       font-size: 12px;
@@ -73,7 +63,6 @@
       text-transform: uppercase;
     }
 
-    /* VSL Card — 4px orange top-border, navy shadow, xl radius */
     .vsl-card {
       border-radius: var(--r-xl);
       border-top: 4px solid var(--primary);
@@ -84,7 +73,6 @@
       overflow: hidden;
     }
 
-    /* Play button pulse ring */
     @keyframes play-pulse {
       0%   { transform: translate(-50%,-50%) scale(1);    opacity: .4; }
       100% { transform: translate(-50%,-50%) scale(1.65); opacity: 0;  }
@@ -119,7 +107,6 @@
       text-align: center;
     }
 
-    /* eyebrow pill */
     .s1-eyebrow {
       display: inline-flex;
       align-items: center;
@@ -139,7 +126,6 @@
     }
     .s1-eyebrow span { color: var(--primary); }
 
-    /* headline — Bebas Neue display */
     .s1-headline {
       font-family: 'DM Sans', system-ui, sans-serif;
       font-size: clamp(30px, 4.4vw, 52px);
@@ -151,7 +137,6 @@
     }
     .s1-headline .money { color: var(--primary); }
 
-    /* subhead */
     .s1-sub {
       font-size: 20px;
       font-weight: 400;
@@ -161,7 +146,6 @@
       margin-bottom: var(--stack-lg);
     }
 
-    /* video */
     .s1-vsl { width: 100%; margin-bottom: var(--stack-md); position: relative; padding-bottom: 32px; }
 
     .s1-thumb {
@@ -204,7 +188,6 @@
       padding: 2px 8px;
     }
 
-    /* play btn */
     .s1-play-btn {
       width: 64px;
       height: 64px;
@@ -220,7 +203,6 @@
     .s1-play-btn:hover { transform: scale(1.07); }
     .s1-play-btn svg { width: 22px; height: 22px; fill: var(--on-surface); margin-left: 3px; }
 
-    /* trust strip */
     .s1-trust {
       display: flex;
       align-items: center;
@@ -244,7 +226,6 @@
     }
     .s1-sep { width: 1px; height: 12px; background: var(--outline-variant); }
 
-    /* floating KPI chip */
     .s1-kpi {
       position: absolute;
       bottom: 0;
@@ -282,7 +263,6 @@
     .s1-kpi-value span { color: var(--primary); }
     .s1-kpi-label { color: var(--outline); }
 
-    /* s1 CTA button */
     .s1-cta {
       display: inline-flex;
       align-items: center;
@@ -375,7 +355,6 @@
       letter-spacing: -0.01em;
       color: var(--on-surface);
     }
-
 
     .s3 {
       background: var(--surface-lowest);
@@ -561,7 +540,6 @@
       margin-top: 2px;
     }
 
-
     .s5 {
       background: var(--surface-low);
       padding: var(--section-pad) var(--gutter);
@@ -590,7 +568,6 @@
       color: var(--on-surface-variant);
     }
 
-    /* product image placeholder */
     .s5-prod-img {
       width: 100%;
       background: linear-gradient(145deg, #1A2540 0%, #131929 55%, #0D1119 100%);
@@ -618,7 +595,6 @@
       color: rgba(255,255,255,.22);
     }
 
-    /* stat chip + category tag */
     .s5-chip {
       font-size: 12.5px;
       font-weight: 700;
@@ -640,7 +616,6 @@
       padding: 4px 10px;
     }
 
-    /* featured card */
     .s5-featured {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -675,7 +650,6 @@
     }
     .s5-feat-stats { display: flex; flex-wrap: wrap; gap: 6px; }
 
-    /* three-up row */
     .s5-trio {
       display: grid;
       grid-template-columns: 1fr 1fr 1fr;
@@ -721,8 +695,6 @@
       border-top: 1px solid var(--outline-variant);
     }
 
-
-    /* ── SECTION 6 · Performance Guarantee ──────────────────── */
     .s6-section {
       background: linear-gradient(150deg, #1A1E27 0%, #272D3C 100%);
       padding: var(--section-pad) var(--gutter);
@@ -827,9 +799,6 @@
       color: rgba(234,236,240,.62);
     }
 
-
-
-    /* ── SECTION 7 · Objection Handling (Variant F · FAQ Accordion) ─ */
     .s7-section {
       background: var(--surface-lowest);
       padding: var(--section-pad) 40px;
@@ -954,8 +923,6 @@
       color: var(--on-surface-variant);
     }
 
-
-    /* ── SECTION 8 · Guarantee Restatement + Scarcity (Variant A · Dark Metrics) ─ */
     .s8-section {
       background: var(--background);
       padding: var(--section-pad) 40px;
@@ -1035,8 +1002,6 @@
       color: var(--on-surface-variant);
     }
 
-
-    /* ── SECTION 9 · Final CTA ───────────────────────────────── */
     .s9-section {
       background: linear-gradient(150deg, #1A1E27 0%, #272D3C 100%);
       padding: var(--section-pad) 40px;
@@ -1215,8 +1180,6 @@
       font-style: italic;
     }
 
-
-    /* ── HEADER ──────────────────────────────────────────────── */
     .hdr {
       position: sticky;
       top: 0;
@@ -1298,8 +1261,6 @@
       background: var(--primary-container);
     }
 
-
-    /* ── FOOTER ──────────────────────────────────────────────── */
     .ftr {
       background: #0D1119;
       padding: 48px 40px 40px;
@@ -1373,7 +1334,6 @@
 
     html { scroll-behavior: smooth; }
 
-    /* Keyboard focus ring — never removed, only restyled */
     :focus-visible {
       outline: 2px solid var(--primary);
       outline-offset: 3px;
@@ -1389,13 +1349,11 @@
     }
     :focus:not(:focus-visible) { outline: none; }
 
-    /* Only stop the decorative pulse ring for reduced-motion users */
     @media (prefers-reduced-motion: reduce) {
       .play-pulse { animation: none; }
       html { scroll-behavior: auto; }
     }
 
-    /* Sections with hard-coded 40px horizontal padding → fluid gutter */
     .hdr        { padding: 0 var(--gutter); }
     .s2         { padding: var(--section-pad) var(--gutter); }
     .s7-section { padding: var(--section-pad) var(--gutter); }
@@ -1403,32 +1361,26 @@
     .s9-section { padding: var(--section-pad) var(--gutter); }
     .ftr        { padding: 40px var(--gutter) 32px; }
 
-    /* Header nav */
     .hdr-link { display: none; }
 
-    /* S1 */
     .s1-kpi   { display: none; }
     .s1-vsl   { padding-bottom: 0; }
     .s1-sub   { font-size: 17px; }
     .s1-trust { flex-wrap: wrap; justify-content: center; gap: 10px 16px; }
     .s1-cta   { width: 100%; justify-content: center; font-size: 15px; padding: 16px 32px; }
 
-    /* S3 — single column stacked */
     .s3-cards { grid-template-columns: 1fr; border-radius: var(--r-lg); }
     .s3-card  { padding: 24px 20px; border-right: none; border-bottom: 1px solid var(--outline-variant); }
     .s3-card:last-child { border-bottom: none; }
 
-    /* S4 */
     .s4-p { font-size: 16px; }
 
-    /* S5 — fully stacked */
     .s5-intro    { margin-bottom: 32px; }
     .s5-featured { grid-template-columns: 1fr; }
     .s5-feat-img { aspect-ratio: 16/9; order: -1; }
     .s5-feat-content { padding: 24px 20px 28px; }
     .s5-trio { grid-template-columns: 1fr; }
 
-    /* S6 — inline numeral beside label, content stacked below */
     .s6-inner { grid-template-columns: 1fr; gap: 40px; }
     .s6-numeral-col {
       flex-direction: row;
@@ -1442,85 +1394,65 @@
     .s6-big-num   { font-size: clamp(64px, 20vw, 120px); line-height: 1; }
     .s6-num-label { font-size: 22px; margin-top: 0; }
 
-    /* S7 — tighter accordion */
     .s7-trigger     { padding: 22px 0; gap: 12px; }
     .s7-panel-inner { padding: 0 8px 24px 40px; }
 
-    /* S8 — single column */
     .s8-metrics { grid-template-columns: 1fr; }
     .s8-metric  { border-right: none; border-bottom: 1px solid var(--outline-variant); padding: 24px 28px; }
     .s8-metric:last-child { border-bottom: none; }
 
-    /* S9 */
     .s9-btn     { padding: 18px 32px; font-size: 16px; width: 100%; }
     .s9-panel-inner { padding: 28px 24px; }
 
-    /* Footer */
     .ftr-top   { flex-direction: column; gap: 16px; }
     .ftr-links { flex-wrap: wrap; gap: 16px 24px; }
 
-
-    /* ── 768px+: tablet ──────────────────────────────────────── */
     @media (min-width: 768px) {
       :root { --section-pad: 88px; --gutter: 24px; }
 
-      /* Header */
       .hdr-link { display: inline; }
 
-      /* S1 */
       .s1-kpi   { display: block; }
       .s1-vsl   { padding-bottom: 32px; }
       .s1-sub   { font-size: 18px; max-width: 640px; }
       .s1-trust { flex-wrap: nowrap; justify-content: center; gap: 18px; }
       .s1-cta   { width: auto; font-size: 17px; padding: 18px 40px; }
 
-      /* S3 — still 1-col at tablet, roomier padding */
       .s3-card  { padding: 32px 28px; }
 
-      /* S4 */
       .s4-p { font-size: 18px; }
 
-      /* S5 — featured 2-col, trio 2-col */
       .s5-intro    { margin-bottom: 48px; }
       .s5-featured { grid-template-columns: 1fr 1fr; }
       .s5-feat-img { aspect-ratio: 4/3; order: 0; }
       .s5-feat-content { padding: 36px 32px; }
       .s5-trio { grid-template-columns: 1fr 1fr; }
 
-      /* S6 — larger numeral at tablet */
       .s6-big-num   { font-size: clamp(72px, 18vw, 140px); }
       .s6-num-label { font-size: 26px; }
 
-      /* S8 — 3-col */
       .s8-metrics { grid-template-columns: 1fr 1fr 1fr; }
       .s8-metric  { border-right: 1px solid var(--outline-variant); border-bottom: none; padding: 32px 36px; }
       .s8-metric:last-child { border-right: none; }
 
-      /* S9 */
       .s9-btn     { width: auto; padding: 20px 60px; font-size: 17px; }
       .s9-panel-inner { padding: 36px 40px; }
 
-      /* Footer */
       .ftr-top   { flex-direction: row; }
       .ftr-links { flex-wrap: nowrap; gap: 20px 32px; }
     }
 
-
-    /* ── 1080px+: desktop ────────────────────────────────────── */
     @media (min-width: 1080px) {
       :root { --section-pad: 120px; --gutter: 40px; }
 
-      /* S3 — 3-col */
       .s3-cards { grid-template-columns: 1fr 1fr 1fr; border-radius: var(--r-xl); }
       .s3-card  { padding: 36px 32px; border-right: 1px solid var(--outline-variant); border-bottom: none; }
       .s3-card:last-child { border-right: none; }
 
-      /* S5 — featured 50/50, trio 3-col */
       .s5-feat-img     { aspect-ratio: 4/3; }
       .s5-feat-content { padding: 48px 44px; }
       .s5-trio { grid-template-columns: 1fr 1fr 1fr; }
 
-      /* S6 — full side-by-side with giant numeral */
       .s6-inner {
         grid-template-columns: 340px 1fr;
         gap: 72px;
@@ -1562,7 +1494,6 @@
       50%     { transform: translateY(4px); }
     }
 
-    /* ── S1 · Orange "IN 90 DAYS" growth-chart thumbnail ─────── */
     .s1-thumb--chart {
       background: linear-gradient(150deg, #F4990F 0%, #E8800A 52%, #D17103 100%);
     }
@@ -1598,9 +1529,9 @@
       z-index: 5;
     }
     .s1-chart-label span { color: #FFFFFF; }
-    /* purple accent on KPI chip (matches Figma) */
+
     .s1-kpi { border-left: 3px solid #6C5CE7; }
-    /* play button overlaps the label */
+
     .s1-thumb--chart .s1-play-btn { background:#fff; }
     .s1-thumb--chart .s1-thumb-footer span { color: rgba(255,255,255,.85); }
     .s1-thumb--chart .s1-duration { background: rgba(43,26,5,.35); }
@@ -1622,14 +1553,12 @@
       object-fit: contain;
       opacity: .82;
       transition: opacity .2s;
-      mix-blend-mode: multiply;   /* drop white PNG background on light section */
+      mix-blend-mode: multiply;
     }
     .s2-logo-img:hover { opacity: 1; }
 
-    /* S2 · amazon logo at top */
     .s2-amazon { display: block; width: 98px; height: auto; margin: 0 auto 22px; }
 
-    /* S2 · "that is what the audit finds" as a pill (override starter divider) */
     .s2-support {
       display: inline-block;
       margin-top: 28px;
@@ -1644,7 +1573,6 @@
       color: var(--on-surface);
     }
 
-    /* ── S3 · borderless cards (no outer box, no dividers) ───── */
     .s3-cards {
       border: none;
       box-shadow: none;
@@ -1658,7 +1586,6 @@
       padding: 0 !important;
     }
 
-    /* ── S3 · Data-viz tiles (replace dashed placeholders) ───── */
     .s3-viz {
       width: 100%;
       aspect-ratio: 16 / 10;
@@ -1683,8 +1610,6 @@
     .s3-viz .lbl-white  { fill: #FFFFFF; }
     .s3-viz .lbl-mute   { fill: var(--on-surface-variant); }
 
-    /* ── S4 · Founder portrait + 2-column ────────────────────── */
-    /* widen the section to span like the Figma (starter capped it at 800px) */
     .s4-inner { max-width: 1120px; }
     .s4-grid {
       display: grid;
@@ -1710,7 +1635,7 @@
       border: 1px solid var(--outline-variant);
       box-shadow: var(--shadow-md);
     }
-    /* silhouette fallback drawn behind the photo */
+
     .s4-portrait::after {
       content: "";
       position: absolute;
@@ -1741,7 +1666,6 @@
     }
     .s4-col .s4-pullquote { font-size: clamp(32px, 3.6vw, 46px); }
 
-    /* ── S5 · Chat-testimonial carousel (3 cards/view) ───────── */
     .s5-carousel { position: relative; }
     .s5-viewport { overflow: hidden; }
     .s5-track {
@@ -1749,7 +1673,7 @@
       gap: 20px;
       transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
     }
-    /* each slide = one chat card; 3 per view (2 gaps of 20px) */
+
     .s5-slide { flex: 0 0 calc((100% - 40px) / 3); }
 
     .s5-card {
@@ -1848,21 +1772,17 @@
     }
     .s5-dot.is-active { background: var(--primary); width: 22px; border-radius: var(--r-full); }
 
-    /* ── Brand logo (real AMZ Expand mark) ───────────────────── */
     .hdr-wordmark, .ftr-wordmark { display: inline-flex; align-items: center; }
     .hdr-logo { height: 28px; width: auto; display: block; }
     .ftr-logo { height: 26px; width: auto; display: block; }
 
-    /* orange accent for section headlines */
     .accent { color: var(--primary); }
 
-    /* inline highlight (orange pen) */
     .hl {
       color: var(--primary);
       background: linear-gradient(transparent 62%, rgba(232,128,10,.16) 0);
     }
 
-    /* S4 caption pills */
     .s4-photo-caps { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
     .s4-cap-pill {
       font-size: 12px;
@@ -1874,7 +1794,6 @@
       padding: 6px 14px;
     }
 
-    /* S6 inline CTA button (numeral column) */
     .s6-cta {
       display: inline-flex;
       align-items: center;
@@ -1892,7 +1811,6 @@
     }
     .s6-cta:hover { background: var(--primary-container); transform: translateY(-2px); }
 
-    /* S6 decorative concentric rings on the right */
     .s6-section { position: relative; overflow: hidden; }
     .s6-section::after {
       content: "";
@@ -1909,12 +1827,11 @@
       pointer-events: none;
     }
     .s6-inner { position: relative; z-index: 1; }
-    /* center the numeral column (90 / Day Guarantee / button) on desktop */
+
     @media (min-width: 1080px) {
       .s6-numeral-col { align-items: center; text-align: center; }
     }
 
-    /* ── S7 · FAQ as separate white cards ────────────────────── */
     .s7-faq { gap: 14px; }
     .s7-item {
       background: var(--surface-lowest);
@@ -1928,17 +1845,16 @@
       gap: 16px;
       padding: 22px 24px;
     }
-    .s7-num-badge { display: none; }          /* design uses inline "1." numbering */
+    .s7-num-badge { display: none; }
     .s7-question { font-size: 16px; font-weight: 600; }
     .s7-question .s7-qn { color: var(--primary); margin-right: 6px; }
     .s7-trigger.is-open .s7-question { color: var(--primary); }
-    /* +/× toggle */
+
     .s7-chevron { transition: border-color .25s, color .25s, transform .35s cubic-bezier(.4,0,.2,1); }
     .s7-trigger.is-open .s7-chevron { transform: rotate(135deg); border-color: var(--primary); color: var(--primary); }
     .s7-panel-inner { padding: 0 24px 24px 24px; }
     .s7-cta-wrap { text-align: center; margin-top: 48px; }
 
-    /* ── S8 · Metrics as separate white icon cards ───────────── */
     .s8-metrics {
       border: none !important;
       box-shadow: none !important;
@@ -1967,10 +1883,10 @@
       stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round;
       flex-shrink: 0;
     }
-    /* align icon optically with the Bebas numeral */
+
     .s8-metric .s8-metric-num { margin-bottom: 0; line-height: 1; }
     .s8-cta-wrap { margin-top: 48px; }
-    /* S8 sub-line under the header */
+
     .s8-header { margin-bottom: 16px; }
     .s8-sub {
       max-width: 520px;
@@ -1980,13 +1896,9 @@
       color: var(--on-surface-variant);
     }
 
-    /* ── S9 · center the header + body (matches Figma) ───────── */
     .s9-header { text-align: center; }
     .s9-header .accent { white-space: nowrap; }
 
-    /* ── Bold headings everywhere ─────────────────────────────
-       Bebas Neue ships a single weight, so a text-stroke gives every
-       display heading a real bold look (desktop + mobile). */
     .s2-number, .s3-header, .s4-pullquote, .s5-header,
     .s6-big-num, .s6-num-label, .s6-header,
     .s7-title, .s8-header, .s8-metric-num, .s9-header {
@@ -2000,13 +1912,10 @@
       margin-right: auto;
     }
 
-    /* ── Responsive for additions ────────────────────────────── */
-    /* S5 carousel: 3 per view → 2 on tablet → 1 on mobile (keep in sync with getPerView() in script.js) */
     @media (max-width: 1024px) {
       .s5-slide { flex-basis: calc((100% - 20px) / 2); }
     }
     @media (max-width: 900px) {
-      /* Founder: full-width photo on top, caption pills in a row, content below */
       .s4-grid { grid-template-columns: 1fr; gap: 24px; }
       .s4-photo { position: static; }
       .s4-portrait { width: 100%; max-width: 380px; aspect-ratio: 1 / 1; }
@@ -2015,25 +1924,25 @@
     @media (max-width: 680px) {
       .s5-slide { flex-basis: 100%; }
     }
-    /* S6: desktop CTA sits in the numeral column; the mobile CTA (at the bottom) is hidden */
+
     .s6-cta--mobile { display: none; }
-    /* S6 numeral column: centred & stacked on stacked layouts (mobile + tablet) */
+
     @media (max-width: 1079px) {
       .s6-numeral-col { flex-direction: column; align-items: center; text-align: center; gap: 6px; }
-      .s6-numeral-col .s6-cta { display: none; }            /* hide top button */
-      .s6-cta--mobile { display: inline-flex; align-self: center; margin-top: 8px; }  /* show bottom button */
+      .s6-numeral-col .s6-cta { display: none; }
+      .s6-cta--mobile { display: inline-flex; align-self: center; margin-top: 8px; }
     }
     @media (max-width: 767px) {
       .s2-logos-row { gap: 8px 28px; }
       .s2-logo-img { height: 82px; }
       .s1-chart-label { font-size: clamp(34px, 11vw, 60px); }
       .s5-controls { margin-top: 20px; }
-      /* bigger "90" on mobile */
+
       .s6-big-num { font-size: clamp(120px, 36vw, 180px); }
-      /* S9 centred on mobile */
+
       .s9-header { text-align: center; }
       .s9-body { text-align: center; }
-      /* Footer centred on mobile (matches mob7) */
+
       .ftr-top { align-items: center; text-align: center; }
       .ftr-brand { align-items: center; }
       .ftr-links { justify-content: center; }

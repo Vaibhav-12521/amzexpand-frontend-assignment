@@ -72,7 +72,7 @@
           counter.textContent = fmt(target * easeOutCubic(progress));
           if (progress < 1) requestAnimationFrame(tick);
         }
-        tick(startTs); // render $0 immediately, then RAF drives the rest
+        tick(startTs);
       }
 
       var obs = new IntersectionObserver(function (entries) {
@@ -111,7 +111,7 @@
 
       var slides = track.children;
       var count = slides.length;
-      var page = 0;          // current page index
+      var page = 0;
       var dots = [];
 
       function perView() {
@@ -158,7 +158,6 @@
         if (e.key === 'ArrowRight') { go(page + 1); }
       });
 
-      // touch / swipe
       var startX = null;
       track.addEventListener('touchstart', function (e) { startX = e.touches[0].clientX; }, { passive: true });
       track.addEventListener('touchend', function (e) {
@@ -168,7 +167,6 @@
         startX = null;
       }, { passive: true });
 
-      // re-layout on resize (debounced); keep current page in range
       var rt;
       window.addEventListener('resize', function () {
         clearTimeout(rt);
